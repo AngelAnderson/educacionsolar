@@ -38,8 +38,9 @@ export async function processLumaBill(
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        model: 'gpt-4o',
-        max_tokens: 1024,
+        model: 'gpt-6-luna',
+        reasoning_effort: 'none',
+        max_completion_tokens: 1024,
         messages: [
           {
             role: 'user',
